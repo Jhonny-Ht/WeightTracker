@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		1B6D1CF22E4E767D00B9C67B /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B6D1CF12E4E767D00B9C67B /* WidgetKit.framework */; };
+		1B6D1CF42E4E767D00B9C67B /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1B6D1CF32E4E767D00B9C67B /* SwiftUI.framework */; };
+		1B6D1D052E4E767F00B9C67B /* LastWeightWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 1B6D1CEF2E4E767D00B9C67B /* LastWeightWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		1B6D1C9E2E4E490D00B9C67B /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,17 +27,129 @@
 			remoteGlobalIDString = 1B6D1C892E4E490B00B9C67B;
 			remoteInfo = WeightTracker;
 		};
+		1B6D1D032E4E767F00B9C67B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1B6D1C822E4E490B00B9C67B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1B6D1CEE2E4E767D00B9C67B;
+			remoteInfo = LastWeightWidgetExtension;
+		};
+		1B6D1D2E2E4E8C0200B9C67B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1B6D1C822E4E490B00B9C67B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1B6D1D1B2E4E8C0000B9C67B;
+			remoteInfo = "WeightTracker iOS";
+		};
+		1B6D1D382E4E8C0200B9C67B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1B6D1C822E4E490B00B9C67B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1B6D1D1B2E4E8C0000B9C67B;
+			remoteInfo = "WeightTracker iOS";
+		};
+		1B6D1D592E4E8EAD00B9C67B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1B6D1C822E4E490B00B9C67B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1B6D1D1B2E4E8C0000B9C67B;
+			remoteInfo = "WeightTracker iOS";
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1B6D1D062E4E767F00B9C67B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				1B6D1D052E4E767F00B9C67B /* LastWeightWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		1B6D1C8A2E4E490B00B9C67B /* WeightTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WeightTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1B6D1C9D2E4E490D00B9C67B /* WeightTrackerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeightTrackerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		1B6D1CA72E4E490D00B9C67B /* WeightTrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WeightTrackerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B6D1CEF2E4E767D00B9C67B /* LastWeightWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = LastWeightWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B6D1CF12E4E767D00B9C67B /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		1B6D1CF32E4E767D00B9C67B /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		1B6D1D0B2E4E76AD00B9C67B /* LastWeightWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LastWeightWidgetExtension.entitlements; sourceTree = "<group>"; };
+		1B6D1D1C2E4E8C0000B9C67B /* WeightTracker iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WeightTracker iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B6D1D2D2E4E8C0200B9C67B /* WeightTracker iOSTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WeightTracker iOSTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		1B6D1D372E4E8C0200B9C67B /* WeightTracker iOSUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WeightTracker iOSUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		1B6D1D092E4E767F00B9C67B /* Exceptions for "LastWeightWidget" folder in "LastWeightWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+				LastWeightWidgetBundle.swift,
+				LastWeightWidgetLiveActivity.swift,
+			);
+			target = 1B6D1CEE2E4E767D00B9C67B /* LastWeightWidgetExtension */;
+		};
+		1B6D1D0F2E4E776700B9C67B /* Exceptions for "WeightTracker" folder in "LastWeightWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				SharedAppGroup.swift,
+			);
+			target = 1B6D1CEE2E4E767D00B9C67B /* LastWeightWidgetExtension */;
+		};
+		1B6D1D4A2E4E8DF500B9C67B /* Exceptions for "WeightTracker" folder in "WeightTracker iOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AddEntryView.swift,
+				Assets.xcassets,
+				ContentView.swift,
+				EditEntryView.swift,
+				EntryDetailView.swift,
+				HealthKitManager.swift,
+				Notifications.swift,
+				Persistence.swift,
+				SettingsView.swift,
+				SharedAppGroup.swift,
+				Stats.swift,
+				UnitHelper.swift,
+				WeightTracker.xcdatamodeld,
+				WeightTrackerApp.swift,
+			);
+			target = 1B6D1D1B2E4E8C0000B9C67B /* WeightTracker iOS */;
+		};
+		1B6D1D582E4E8E8B00B9C67B /* Exceptions for "WeightTracker iOS" folder in "WeightTracker iOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				ContentView.swift,
+				Persistence.swift,
+				WeightTracker_iOS.xcdatamodeld,
+				WeightTracker_iOSApp.swift,
+				"WeightTracker-iOS-Info.plist",
+			);
+			target = 1B6D1D1B2E4E8C0000B9C67B /* WeightTracker iOS */;
+		};
+		1B6D1D5C2E4E8F4600B9C67B /* Exceptions for "WeightTracker" folder in "WeightTracker" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+			);
+			target = 1B6D1C892E4E490B00B9C67B /* WeightTracker */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		1B6D1C8C2E4E490B00B9C67B /* WeightTracker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1B6D1D5C2E4E8F4600B9C67B /* Exceptions for "WeightTracker" folder in "WeightTracker" target */,
+				1B6D1D0F2E4E776700B9C67B /* Exceptions for "WeightTracker" folder in "LastWeightWidgetExtension" target */,
+				1B6D1D4A2E4E8DF500B9C67B /* Exceptions for "WeightTracker" folder in "WeightTracker iOS" target */,
+			);
 			path = WeightTracker;
 			sourceTree = "<group>";
 		};
@@ -43,6 +161,32 @@
 		1B6D1CAA2E4E490D00B9C67B /* WeightTrackerUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = WeightTrackerUITests;
+			sourceTree = "<group>";
+		};
+		1B6D1CF52E4E767D00B9C67B /* LastWeightWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1B6D1D092E4E767F00B9C67B /* Exceptions for "LastWeightWidget" folder in "LastWeightWidgetExtension" target */,
+			);
+			path = LastWeightWidget;
+			sourceTree = "<group>";
+		};
+		1B6D1D1D2E4E8C0000B9C67B /* WeightTracker iOS */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				1B6D1D582E4E8E8B00B9C67B /* Exceptions for "WeightTracker iOS" folder in "WeightTracker iOS" target */,
+			);
+			path = "WeightTracker iOS";
+			sourceTree = "<group>";
+		};
+		1B6D1D302E4E8C0200B9C67B /* WeightTracker iOSTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "WeightTracker iOSTests";
+			sourceTree = "<group>";
+		};
+		1B6D1D3A2E4E8C0200B9C67B /* WeightTracker iOSUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "WeightTracker iOSUITests";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,15 +213,51 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		1B6D1CEC2E4E767D00B9C67B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1B6D1CF42E4E767D00B9C67B /* SwiftUI.framework in Frameworks */,
+				1B6D1CF22E4E767D00B9C67B /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B6D1D192E4E8C0000B9C67B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B6D1D2A2E4E8C0200B9C67B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B6D1D342E4E8C0200B9C67B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		1B6D1C812E4E490B00B9C67B = {
 			isa = PBXGroup;
 			children = (
+				1B6D1D0B2E4E76AD00B9C67B /* LastWeightWidgetExtension.entitlements */,
 				1B6D1C8C2E4E490B00B9C67B /* WeightTracker */,
 				1B6D1CA02E4E490D00B9C67B /* WeightTrackerTests */,
 				1B6D1CAA2E4E490D00B9C67B /* WeightTrackerUITests */,
+				1B6D1CF52E4E767D00B9C67B /* LastWeightWidget */,
+				1B6D1D1D2E4E8C0000B9C67B /* WeightTracker iOS */,
+				1B6D1D302E4E8C0200B9C67B /* WeightTracker iOSTests */,
+				1B6D1D3A2E4E8C0200B9C67B /* WeightTracker iOSUITests */,
+				1B6D1CF02E4E767D00B9C67B /* Frameworks */,
 				1B6D1C8B2E4E490B00B9C67B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +268,21 @@
 				1B6D1C8A2E4E490B00B9C67B /* WeightTracker.app */,
 				1B6D1C9D2E4E490D00B9C67B /* WeightTrackerTests.xctest */,
 				1B6D1CA72E4E490D00B9C67B /* WeightTrackerUITests.xctest */,
+				1B6D1CEF2E4E767D00B9C67B /* LastWeightWidgetExtension.appex */,
+				1B6D1D1C2E4E8C0000B9C67B /* WeightTracker iOS.app */,
+				1B6D1D2D2E4E8C0200B9C67B /* WeightTracker iOSTests.xctest */,
+				1B6D1D372E4E8C0200B9C67B /* WeightTracker iOSUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		1B6D1CF02E4E767D00B9C67B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1B6D1CF12E4E767D00B9C67B /* WidgetKit.framework */,
+				1B6D1CF32E4E767D00B9C67B /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +295,12 @@
 				1B6D1C862E4E490B00B9C67B /* Sources */,
 				1B6D1C872E4E490B00B9C67B /* Frameworks */,
 				1B6D1C882E4E490B00B9C67B /* Resources */,
+				1B6D1D062E4E767F00B9C67B /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				1B6D1D042E4E767F00B9C67B /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				1B6D1C8C2E4E490B00B9C67B /* WeightTracker */,
@@ -152,6 +347,7 @@
 			);
 			dependencies = (
 				1B6D1CA92E4E490D00B9C67B /* PBXTargetDependency */,
+				1B6D1D5A2E4E8EAD00B9C67B /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				1B6D1CAA2E4E490D00B9C67B /* WeightTrackerUITests */,
@@ -161,6 +357,96 @@
 			);
 			productName = WeightTrackerUITests;
 			productReference = 1B6D1CA72E4E490D00B9C67B /* WeightTrackerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		1B6D1CEE2E4E767D00B9C67B /* LastWeightWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B6D1D0A2E4E767F00B9C67B /* Build configuration list for PBXNativeTarget "LastWeightWidgetExtension" */;
+			buildPhases = (
+				1B6D1CEB2E4E767D00B9C67B /* Sources */,
+				1B6D1CEC2E4E767D00B9C67B /* Frameworks */,
+				1B6D1CED2E4E767D00B9C67B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1B6D1CF52E4E767D00B9C67B /* LastWeightWidget */,
+			);
+			name = LastWeightWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = LastWeightWidgetExtension;
+			productReference = 1B6D1CEF2E4E767D00B9C67B /* LastWeightWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		1B6D1D1B2E4E8C0000B9C67B /* WeightTracker iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B6D1D3F2E4E8C0200B9C67B /* Build configuration list for PBXNativeTarget "WeightTracker iOS" */;
+			buildPhases = (
+				1B6D1D182E4E8C0000B9C67B /* Sources */,
+				1B6D1D192E4E8C0000B9C67B /* Frameworks */,
+				1B6D1D1A2E4E8C0000B9C67B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1B6D1D1D2E4E8C0000B9C67B /* WeightTracker iOS */,
+			);
+			name = "WeightTracker iOS";
+			packageProductDependencies = (
+			);
+			productName = "WeightTracker iOS";
+			productReference = 1B6D1D1C2E4E8C0000B9C67B /* WeightTracker iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		1B6D1D2C2E4E8C0200B9C67B /* WeightTracker iOSTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B6D1D422E4E8C0200B9C67B /* Build configuration list for PBXNativeTarget "WeightTracker iOSTests" */;
+			buildPhases = (
+				1B6D1D292E4E8C0200B9C67B /* Sources */,
+				1B6D1D2A2E4E8C0200B9C67B /* Frameworks */,
+				1B6D1D2B2E4E8C0200B9C67B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1B6D1D2F2E4E8C0200B9C67B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1B6D1D302E4E8C0200B9C67B /* WeightTracker iOSTests */,
+			);
+			name = "WeightTracker iOSTests";
+			packageProductDependencies = (
+			);
+			productName = "WeightTracker iOSTests";
+			productReference = 1B6D1D2D2E4E8C0200B9C67B /* WeightTracker iOSTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		1B6D1D362E4E8C0200B9C67B /* WeightTracker iOSUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1B6D1D452E4E8C0200B9C67B /* Build configuration list for PBXNativeTarget "WeightTracker iOSUITests" */;
+			buildPhases = (
+				1B6D1D332E4E8C0200B9C67B /* Sources */,
+				1B6D1D342E4E8C0200B9C67B /* Frameworks */,
+				1B6D1D352E4E8C0200B9C67B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1B6D1D392E4E8C0200B9C67B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				1B6D1D3A2E4E8C0200B9C67B /* WeightTracker iOSUITests */,
+			);
+			name = "WeightTracker iOSUITests";
+			packageProductDependencies = (
+			);
+			productName = "WeightTracker iOSUITests";
+			productReference = 1B6D1D372E4E8C0200B9C67B /* WeightTracker iOSUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -182,7 +468,21 @@
 					};
 					1B6D1CA62E4E490D00B9C67B = {
 						CreatedOnToolsVersion = 16.4;
-						TestTargetID = 1B6D1C892E4E490B00B9C67B;
+						TestTargetID = 1B6D1D1B2E4E8C0000B9C67B;
+					};
+					1B6D1CEE2E4E767D00B9C67B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					1B6D1D1B2E4E8C0000B9C67B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					1B6D1D2C2E4E8C0200B9C67B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 1B6D1D1B2E4E8C0000B9C67B;
+					};
+					1B6D1D362E4E8C0200B9C67B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 1B6D1D1B2E4E8C0000B9C67B;
 					};
 				};
 			};
@@ -203,6 +503,10 @@
 				1B6D1C892E4E490B00B9C67B /* WeightTracker */,
 				1B6D1C9C2E4E490D00B9C67B /* WeightTrackerTests */,
 				1B6D1CA62E4E490D00B9C67B /* WeightTrackerUITests */,
+				1B6D1CEE2E4E767D00B9C67B /* LastWeightWidgetExtension */,
+				1B6D1D1B2E4E8C0000B9C67B /* WeightTracker iOS */,
+				1B6D1D2C2E4E8C0200B9C67B /* WeightTracker iOSTests */,
+				1B6D1D362E4E8C0200B9C67B /* WeightTracker iOSUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +527,34 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		1B6D1CA52E4E490D00B9C67B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B6D1CED2E4E767D00B9C67B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B6D1D1A2E4E8C0000B9C67B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B6D1D2B2E4E8C0200B9C67B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B6D1D352E4E8C0200B9C67B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +585,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		1B6D1CEB2E4E767D00B9C67B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B6D1D182E4E8C0000B9C67B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B6D1D292E4E8C0200B9C67B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1B6D1D332E4E8C0200B9C67B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +625,26 @@
 			isa = PBXTargetDependency;
 			target = 1B6D1C892E4E490B00B9C67B /* WeightTracker */;
 			targetProxy = 1B6D1CA82E4E490D00B9C67B /* PBXContainerItemProxy */;
+		};
+		1B6D1D042E4E767F00B9C67B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1B6D1CEE2E4E767D00B9C67B /* LastWeightWidgetExtension */;
+			targetProxy = 1B6D1D032E4E767F00B9C67B /* PBXContainerItemProxy */;
+		};
+		1B6D1D2F2E4E8C0200B9C67B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1B6D1D1B2E4E8C0000B9C67B /* WeightTracker iOS */;
+			targetProxy = 1B6D1D2E2E4E8C0200B9C67B /* PBXContainerItemProxy */;
+		};
+		1B6D1D392E4E8C0200B9C67B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1B6D1D1B2E4E8C0000B9C67B /* WeightTracker iOS */;
+			targetProxy = 1B6D1D382E4E8C0200B9C67B /* PBXContainerItemProxy */;
+		};
+		1B6D1D5A2E4E8EAD00B9C67B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1B6D1D1B2E4E8C0000B9C67B /* WeightTracker iOS */;
+			targetProxy = 1B6D1D592E4E8EAD00B9C67B /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -526,7 +906,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_TARGET_NAME = WeightTracker;
+				TEST_TARGET_NAME = "WeightTracker iOS";
 				XROS_DEPLOYMENT_TARGET = 2.5;
 			};
 			name = Debug;
@@ -548,8 +928,218 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2,7";
-				TEST_TARGET_NAME = WeightTracker;
+				TEST_TARGET_NAME = "WeightTracker iOS";
 				XROS_DEPLOYMENT_TARGET = 2.5;
+			};
+			name = Release;
+		};
+		1B6D1D072E4E767F00B9C67B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = LastWeightWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 29U6S73CTR;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LastWeightWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LastWeightWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haotianjohnny.WeightTracker.LastWeightWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1B6D1D082E4E767F00B9C67B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = LastWeightWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 29U6S73CTR;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LastWeightWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = LastWeightWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.haotianjohnny.WeightTracker.LastWeightWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1B6D1D402E4E8C0200B9C67B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "WeightTracker iOS/WeightTracker iOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 29U6S73CTR;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "WeightTracker-iOS-Info.plist";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "允许读取您的体重数据用于展示趋势和计算统计\n";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "允许将您的体重记录同步到 Apple 健康\n";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.haotianjohnny.WeightTracker.WeightTracker-iOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		1B6D1D412E4E8C0200B9C67B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "WeightTracker iOS/WeightTracker iOS.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 29U6S73CTR;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "WeightTracker-iOS-Info.plist";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "允许读取您的体重数据用于展示趋势和计算统计\n";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "允许将您的体重记录同步到 Apple 健康\n";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.haotianjohnny.WeightTracker.WeightTracker-iOS";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1B6D1D432E4E8C0200B9C67B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 29U6S73CTR;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.haotianjohnny.WeightTracker.WeightTracker-iOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeightTracker iOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeightTracker iOS";
+			};
+			name = Debug;
+		};
+		1B6D1D442E4E8C0200B9C67B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 29U6S73CTR;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.haotianjohnny.WeightTracker.WeightTracker-iOSTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WeightTracker iOS.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WeightTracker iOS";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		1B6D1D462E4E8C0200B9C67B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 29U6S73CTR;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.haotianjohnny.WeightTracker.WeightTracker-iOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "WeightTracker iOS";
+			};
+			name = Debug;
+		};
+		1B6D1D472E4E8C0200B9C67B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 29U6S73CTR;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.haotianjohnny.WeightTracker.WeightTracker-iOSUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "WeightTracker iOS";
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -588,6 +1178,42 @@
 			buildConfigurations = (
 				1B6D1CB82E4E490D00B9C67B /* Debug */,
 				1B6D1CB92E4E490D00B9C67B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1B6D1D0A2E4E767F00B9C67B /* Build configuration list for PBXNativeTarget "LastWeightWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B6D1D072E4E767F00B9C67B /* Debug */,
+				1B6D1D082E4E767F00B9C67B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1B6D1D3F2E4E8C0200B9C67B /* Build configuration list for PBXNativeTarget "WeightTracker iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B6D1D402E4E8C0200B9C67B /* Debug */,
+				1B6D1D412E4E8C0200B9C67B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1B6D1D422E4E8C0200B9C67B /* Build configuration list for PBXNativeTarget "WeightTracker iOSTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B6D1D432E4E8C0200B9C67B /* Debug */,
+				1B6D1D442E4E8C0200B9C67B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1B6D1D452E4E8C0200B9C67B /* Build configuration list for PBXNativeTarget "WeightTracker iOSUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B6D1D462E4E8C0200B9C67B /* Debug */,
+				1B6D1D472E4E8C0200B9C67B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
